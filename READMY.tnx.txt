@@ -1,0 +1,17 @@
+LUMINA - Minimalist Landing Page Template
+
+  How to use:
+
+ Open index.html in any browser to preview.
+
+ All styles are located in style.css.
+
+  Features:
+
+Fully Responsive
+
+Minimalist Design
+
+Clean HTML5/CSS3 code
+ 
+IMPORTANT: Please unzip (extract) the entire archive before opening the index.html file in your browser. Otherwise, the styles and images may not load correctly.
